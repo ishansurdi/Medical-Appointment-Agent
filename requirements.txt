@@ -1,0 +1,26 @@
+# Core app framework
+streamlit==1.38.0
+
+# Data handling
+pandas==2.2.2
+numpy==1.26.4
+
+# Email + environment
+python-dotenv==1.0.1
+email-validator==2.2.0
+
+# HTTP / APIs
+requests==2.32.3
+
+# Timezone and scheduling
+pytz==2024.2
+apscheduler==3.10.4
+
+# For JSON and serialization
+simplejson==3.19.2
+
+# Optional utils for parsing/export
+icalendar==5.0.12
+
+# If using Gmail SMTP or generic SMTP
+smtplib-client==0.1.1
